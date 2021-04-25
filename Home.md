@@ -4,7 +4,7 @@ Welcome to the splunk-appinspect-pipeline wiki!
 
 This simple collection of tools and howto for Splunk Appinspect are provided to help integration Splunk Appinspect unit testing and quality checks in your own CI/CD workflow.
 
-In a nutshell:
+### In a nutshell:
 
 - The script "appinspect_vetting.sh" is a shell wrapper you can call to handle the Appinspect execution, and bypass some annoying limitations of Appinspect (more explanations to come)
 
@@ -13,6 +13,10 @@ In a nutshell:
 - We use Appinspect API rather than Appinspect CLI, the API is more powerful and a better choice in term of design
 
 - You need to have Splunk.com credentials to login to the Splunk Appinspect API and get a token we use for the time of the execution
+
+### Purpose:
+
+The purpose of this tooling is to provide an easy and valuable wrapper layer to Appinspect API, to integrate Appinspect automatically in a CI/CD workflow (with Jenkins, CircleCI and so forth) and perform unit testing and quality against customer's private Splunk application developments.
 
 ## Appinspect:
 

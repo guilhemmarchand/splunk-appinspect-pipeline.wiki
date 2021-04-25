@@ -16,5 +16,13 @@ In a nutshell:
 
 ## Appinspect:
 
+Main links for reference:
+
+- https://dev.splunk.com/enterprise/docs/developapps/testvalidate/appinspect/
+- https://dev.splunk.com/enterprise/docs/reference/appinspecttagreference/
+- https://dev.splunk.com/enterprise/docs/reference/splunkappinspectcheck/
+
+
+
 
 

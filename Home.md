@@ -213,7 +213,7 @@ In short:
 
 Example:
 
-
+![img/circleci_img001.png](img/circleci_img001.png)
 
 
 

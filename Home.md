@@ -85,6 +85,21 @@ For instance, if you application needs to be defining indexes, you can use check
 
 The output file path for the HTML report, this artefact will be made available within your CI/CD tool for review and investigation purposes.
 
+## Exit codes:
+
+The exist code is very important, this is basically what will determinse if your pipeline is failing or not, the result of your unit testing, when the conditions are met and all went well, the script returns an exit 0 which your CI/CD interprets as a successful build.
+
+_Other exit codes will be returned as follows:_
+
+`# exit 0: Appinspect is successful, failures were not reported or reported failures are excluded`
+`# exit 100: bad parameters`
+`# exit 1: tgz app archive not found or empty`
+`# exit 2: Appinspect API login failed`
+`# exit 3: Appinspect API upload has failed or timed out`
+`# exit 4: Appinspect reported failures, which failures are not excluded checks`
+`# exit 5: Appinspect status is unknown, likely something unexpected happened`
+
+
 
 
 

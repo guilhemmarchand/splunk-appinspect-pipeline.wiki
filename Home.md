@@ -91,15 +91,15 @@ The exist code is very important, this is basically what will determinse if your
 
 _Other exit codes will be returned as follows:_
 
-`# exit 0: Appinspect is successful, failures were not reported or reported failures are excluded`
-`# exit 100: bad parameters`
-`# exit 1: tgz app archive not found or empty`
-`# exit 2: Appinspect API login failed`
-`# exit 3: Appinspect API upload has failed or timed out`
-`# exit 4: Appinspect reported failures, which failures are not excluded checks`
-`# exit 5: Appinspect status is unknown, likely something unexpected happened`
-
-
+```
+# exit 0: Appinspect is successful, failures were not reported or reported failures are excluded
+# exit 100: bad parameters
+# exit 1: tgz app archive not found or empty
+# exit 2: Appinspect API login failed
+# exit 3: Appinspect API upload has failed or timed out
+# exit 4: Appinspect reported failures, which failures are not excluded checks
+# exit 5: Appinspect status is unknown, likely something unexpected happened
+```
 
 
 

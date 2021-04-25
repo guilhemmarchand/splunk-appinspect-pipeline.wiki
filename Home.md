@@ -22,7 +22,9 @@ Main links for reference:
 - https://dev.splunk.com/enterprise/docs/reference/appinspecttagreference/
 - https://dev.splunk.com/enterprise/docs/reference/splunkappinspectcheck/
 
+Appinspect limitations:
 
+Appinspect is great and powerful, thus integrating it in a custom CI/CD pipeline for private Splunk applications has some caveheats.
 
 
 

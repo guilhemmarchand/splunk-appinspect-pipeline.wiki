@@ -26,5 +26,9 @@ Appinspect limitations:
 
 Appinspect is great and powerful, thus integrating it in a custom CI/CD pipeline for private Splunk applications has some caveheats.
 
+Essentially, the big limitation for private apps unit testing relies on the fact that you cannot ignore a single check, or a list of checks, that do not necessary make sense in the context of private applicatons, instead Appinspect not to be issuing a failure status requires to ignore the full set of checks (tags), which simply defeats most of its purpose.
+
+
+
 
 

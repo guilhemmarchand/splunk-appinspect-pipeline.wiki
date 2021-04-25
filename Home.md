@@ -208,6 +208,12 @@ In short:
 
 - CirclCI gets the latest application code from the Git and branch repository that was commited
 - It gets the current version of appinspect_vetting.sh automatically
+- the application is packaged, and submitted to Appinspect via the shell wrapper
+- Appinspect result is parsed and investigated, an exit code defining the result is returned to CircleCI and the HTML report is saved as an aretfact
+
+Example:
+
+
 
 
 

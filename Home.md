@@ -109,6 +109,10 @@ Consider the following example I am using myself for [trackMe](https://splunkbas
 - Because this app requires the declaration of indexes (due to the usage of collect/mcollect), a normal Appinspect would fail systematically
 - In addition, I have to handle the authentication, submitting the app, polling the status, inspecting the status and polling the report, all complex steps that need to be automated, the shell script handles all of these for me very easily
 
+
+***
+
+
 .circleci/config.yml:
 
 ```

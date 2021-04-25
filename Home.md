@@ -204,6 +204,10 @@ workflows:
               ignore: /.*/
 ```
 
+In short:
+
+- CirclCI gets the latest application code from the Git and branch repository that was commited
+- It gets the current version of appinspect_vetting.sh automatically
 
 
 

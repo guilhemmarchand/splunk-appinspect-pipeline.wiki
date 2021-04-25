@@ -213,7 +213,7 @@ In short:
 
 Example:
 
-![../img/circleci_img001.png](../img/circleci_img001.png)
+[https://github.com/guilhemmarchand/splunk-appinspect-pipeline/blob/main/img/circleci_img001.png](https://github.com/guilhemmarchand/splunk-appinspect-pipeline/blob/main/img/circleci_img001.png)
 
 
 

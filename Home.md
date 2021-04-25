@@ -101,6 +101,8 @@ _Other exit codes will be returned as follows:_
 # exit 5: Appinspect status is unknown, likely something unexpected happened
 ```
 
+## Integration example: CircleCI
+
 
 
 

@@ -2,7 +2,7 @@ Welcome to the splunk-appinspect-pipeline wiki!
 
 ## Introduction:
 
-This simple collection of tools and howto for Splunk Appinspect are provided to help integration Splunk Appinspect unit testing and quality checks in your own CI/CD workflow.
+This simple collection of tools and tutorial for Splunk Appinspect are provided to ease the integration of Splunk Appinspect unit testing and quality checks in your own CI/CD workflow for private Splunk application development.
 
 ### In a nutshell:
 
@@ -33,6 +33,27 @@ Appinspect is great and powerful, thus integrating it in a custom CI/CD pipeline
 Essentially, the big limitation for private apps unit testing relies on the fact that you cannot ignore a single check, or a list of checks, that do not necessary make sense in the context of private applicatons.
 
 Instead, To avoid failures, Appinspect requires to ignore the full set of checks (tags), which simply defeats most of its purpose.
+
+
+## Usage
+
+### Script: appinspect_vetting.sh
+
+This is a tiny but powerful interface to Appinspect API which makes your life much easier, and allows you to ignore specific checks which would fail a normal Appinspect run, the usage is:
+
+```
+--username=<splunk_base_login> --password=<splunk_base_password> --app=<tgz_app_archive> --included_tags=<appinspect_included_tags> --excluded_tags=<appinspect_excluded_tags> --excluded_checks=<appinspect_excluded_checks>
+```
+
+_Arguments:_
+
+--username
+
+
+
+
+
+
 
 
 

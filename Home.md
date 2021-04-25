@@ -103,6 +103,15 @@ _Other exit codes will be returned as follows:_
 
 ## Integration example: CircleCI
 
+Consider the following example I am using myself for [trackMe](https://splunkbase.splunk.com/app/4621):
+
+- When a commit is made in GitHub, CircleCI runs Appinspect automatically calling the appinspect_vetting.sh
+- Because this app requires the declaration of indexes (due to the usage of collect/mcollect), a normal Appinspect would fail systematically
+- In addition, I have to handle the authentication, submitting the app, polling the status, inspecting the status and polling the report, all complex steps that need to be automated
+
+
+
+
 
 
 

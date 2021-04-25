@@ -47,7 +47,45 @@ This is a tiny but powerful interface to Appinspect API which makes your life mu
 
 _Arguments:_
 
---username
+- username:
+
+This is your Splunk.com username to login to the Appinspect API, this argument is mandatory.
+
+- password:
+
+The password in clear text, do not worry about submitting your password in clear text at this stage, your CI/CD favourite too will easily takes in charge to obfuscate its value. (the purpose of this script is to be called automatically by your CI/CD)
+
+This argument is mandatory.
+
+- app:
+
+The tgz archive path containing the Splunk application to be submitted, this argument is mandatory.
+
+- included_tags:
+
+The list of tags to be used (csv list), refer to: https://dev.splunk.com/enterprise/docs/reference/appinspecttagreference
+A valid choice can be `splunk_appinspect` given that this script can handle custom list of checks to be ignored if these are failing.
+
+This argument is mandatory.
+
+- excluded_tags:
+
+The list of tags to be ignored (csv list).
+A valid choice can be `manual`.
+
+This argument is optional.
+
+- excluded_checks:
+
+A list of checks that will be ignored if failures happen (csv list of checks), add any check you want to ignore if failing.
+
+For instance, if you application needs to be defining indexes, you can use check_indexes_conf_does_not_exist to ignore this check result automatically.
+
+- html_report_out:
+
+The output file path for the HTML report, this artefact will be made available within your CI/CD tool for review and investigation purposes.
+
+
 
 
 

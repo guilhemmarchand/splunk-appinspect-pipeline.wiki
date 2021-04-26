@@ -18,6 +18,13 @@ This simple collection of tools and tutorial for Splunk Appinspect are provided 
 
 The purpose of this tooling is to provide an easy and valuable wrapper layer to Appinspect API, to integrate Appinspect automatically in a CI/CD workflow (with Jenkins, CircleCI and so forth) and perform unit testing and quality against customer's private Splunk application developments.
 
+## Download:
+
+**Get the code in this Git repository:**
+
+https://github.com/guilhemmarchand/splunk-appinspect-pipeline
+
+
 ## Appinspect:
 
 ### Main links for reference:
